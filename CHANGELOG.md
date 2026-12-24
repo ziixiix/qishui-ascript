@@ -1,6 +1,6 @@
 # 更新日志
 
-作者： [ TG @ziixiix ](https://t.me/ziixiix)
+作者： TG [@ziixiix](https://t.me/ziixiix)
 
 ## v0.1.1
 
