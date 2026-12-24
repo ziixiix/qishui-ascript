@@ -63,7 +63,8 @@ qishui-ascript/
 
 ### 二、安装
 
-### 2.1 Android-安卓
+#### 2.1 安卓（Android）
+
 1. 手机装 AScript 安卓版（建议 4.0.17 以上，太旧的版本接口对不上），打开一次，运行模式选「无障碍模式」。
 2. 开好三个权限：无障碍、悬浮窗、录屏/图色。少一个都会卡住。
 3. 解压安卓 zip，把整个 `reward_script` 文件夹放到手机内部存储 `/sdcard/airscript/model/` 下。
@@ -71,7 +72,7 @@ qishui-ascript/
 5. 先打开汽水音乐登录，确认首页右上角能看到「免」入口。
 6. 回 AScript 工程管理，运行 `reward_script` 工程。
 
-### 2.2 iOS-苹果
+#### 2.2 苹果（iOS）
 
 1. 按 AScript 官方文档装好 AScript iOS 版并完成激活授权。iOS 没有 `/sdcard` 目录，别照安卓的放法。
 2. 解压 iOS zip，把 `reward_script` 文件夹用 AScript 的 VS Code 插件整体同步到 iPhone，或在 AScript App 工程管理里导入。工程根目录必须是 `__init__.py` 所在的那一层。
