@@ -35,7 +35,6 @@ qishui-ascript/
 │   └── res/img/              # 预留模板图目录
 ├── tests/test_core.py        # 核心逻辑单元测试（电脑可跑）
 ├── tools/package.py          # 打包安卓 / iOS 两个可直接导入的 zip
-├── docs/使用教程.md          # 使用教程与避坑指南（与本文同步）
 ├── CHANGELOG.md
 ├── LICENSE
 └── README.md
