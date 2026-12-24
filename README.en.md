@@ -50,7 +50,7 @@ qishui-ascript/
 ## Android setup
 
 1. Install AScript for Android, open it once, choose accessibility mode, and grant accessibility, overlay, and screen-capture permissions.
-2. Rename this repo's `android` folder to `qishui-ascript` and put it under `/sdcard/airscript/model/` on the phone, so the path is `/sdcard/airscript/model/qishui-ascript/__init__.py` with no extra nesting. Release zips unpack the same way.
+2. Rename this repo's `android` folder to `reward_script` and put it under `/sdcard/airscript/model/` on the phone, so the path is `/sdcard/airscript/model/reward_script/__init__.py` with no extra nesting. The project folder name must not contain a hyphen: AScript loads it as a Python package and hyphenated names fail to import. Release zips unpack the same way.
 3. Open Qishui Music, log in, and confirm the "免" entry is visible on the home screen.
 4. First run: set `calibrate` to `True` in `config.py`, run the project from AScript's project manager, and check the logged texts and ratio coordinates. Set it back to `False` for real runs.
 5. To avoid the system killing AScript mid-run, whitelist it from battery optimization and allow autostart / background activity.

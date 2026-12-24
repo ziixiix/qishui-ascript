@@ -2,6 +2,11 @@
 
 作者： [ TG @ziixiix ](https://t.me/ziixiix)
 
+## v0.1.1
+
+- 修复工程文件夹名：zip 内顶层文件夹由 `qishui-ascript` 改为 `reward_script`。AScript 按 Python 包加载工程，带连字符的文件夹名导入会失败。安卓真机实测反馈后修正，iOS 同步改名。
+- 新增 `docs/使用教程.md`：双端安装、校准、配置说明与 23 条常见踩坑。
+
 ## v0.1.0
 
 - 首个版本：一个仓库同时包含安卓版与 iOS 版，基于 AScript。
