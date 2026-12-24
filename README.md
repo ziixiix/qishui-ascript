@@ -51,9 +51,9 @@ qishui-ascript/
 ## 安卓版安装
 
 1. 手机装 AScript 安卓版，打开一次，运行模式选「无障碍模式」，开好无障碍、悬浮窗、录屏/图色权限。
-2. 把本仓库 `android` 文件夹改名为 `qishui-ascript`，整体放到手机内部存储的 `/sdcard/airscript/model/` 下。最终层级必须是 `/sdcard/airscript/model/qishui-ascript/__init__.py`，不要多套一层文件夹。也可以下载发行版里的安卓 zip，解压后同理放置。
+2. 把本仓库 `android` 文件夹改名为 `reward_script`，整体放到手机内部存储的 `/sdcard/airscript/model/` 下。最终层级必须是 `/sdcard/airscript/model/reward_script/__init__.py`，不要多套一层文件夹。工程文件夹名不要带连字符，AScript 按 Python 包加载，带 `-` 的名字导入会失败。也可以下载发行版里的安卓 zip，解压后同理放置。
 3. 先打开汽水音乐登录，并确认首页能看到「免」入口。
-4. 第一次先把 `config.py` 里的 `calibrate` 改成 `True`，在 AScript「工程管理」里运行 `qishui-ascript`，看日志打印的识别文字和比例坐标；确认无误后改回 `False` 再正式运行。
+4. 第一次先把 `config.py` 里的 `calibrate` 改成 `True`，在 AScript「工程管理」里运行 `reward_script`，看日志打印的识别文字和比例坐标；确认无误后改回 `False` 再正式运行。
 5. 正式运行后不用管，它会自己循环。想中途停，在 AScript 里停止工程即可。
 
 防中断建议：把 AScript 加进电池优化白名单并允许自启动、后台高耗电；脚本会尝试保持屏幕常亮，但系统杀后台是脚本管不了的。
@@ -61,7 +61,7 @@ qishui-ascript/
 ## iOS 版安装
 
 1. 按 [ AScript 官方文档 ](https://www.ascript.cn/docs/ios/intro/) 装好 AScript iOS 版并完成激活授权。注意 iOS 没有安卓的 `/sdcard` 目录，不要照安卓的放法操作。
-2. 用 AScript 的 VS Code 插件把本仓库 `ios` 文件夹整体同步到 iPhone，或在 AScript App 的工程管理里导入。工程根目录必须是 `__init__.py` 所在的那一层。
+2. 把本仓库 `ios` 文件夹改名为 `reward_script`，用 AScript 的 VS Code 插件整体同步到 iPhone，或在 AScript App 的工程管理里导入。工程根目录必须是 `__init__.py` 所在的那一层，文件夹名同样不要带连字符。
 3. 先打开汽水音乐登录，并确认首页能看到「免」入口。
 4. 同样先把 `config.py` 里的 `calibrate` 改成 `True` 跑一遍看日志，确认识别和坐标无误后改回 `False` 正式运行。
 5. 如果点击经常没反应，多半是点击通道的问题：优先用 AScript 的 Agent 模式，或按官方说明配 ESP32 蓝牙 HID 外设。这属于 AScript 的运行环境问题，不是脚本逻辑问题。

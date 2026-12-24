@@ -8,8 +8,9 @@
 Driver 接口。流程判定、点击白名单、停止条件都在共用核心里，
 与 iOS 版完全一致。改配置请改 config.py，不要改这里。
 
-运行方式：把整个 android 文件夹改名为 qishui-ascript 放到手机
+运行方式：把整个 android 文件夹改名为 reward_script 放到手机
 /sdcard/airscript/model/ 下，在 AScript「工程管理」里点运行。
+工程文件夹名不要带连字符，AScript 按 Python 包加载，带 - 的名字导入会失败。
 AScript 工程入口约定为 __init__.py 且主体直接写在顶层，不要加
 if __name__ == "__main__" 判断。
 """

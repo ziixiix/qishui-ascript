@@ -6,7 +6,7 @@
 用法：python tools/package.py
 输出：dist/qishui-ascript-android-v<版本>.zip
       dist/qishui-ascript-ios-v<版本>.zip
-每个 zip 内只有一个顶层文件夹 qishui-ascript/，其根目录就是
+每个 zip 内只有一个顶层文件夹 reward_script/，其根目录就是
 __init__.py，解压后整文件夹放到对应位置即可，不用再套一层。
 """
 
@@ -15,7 +15,8 @@ import re
 import zipfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-PROJECT_NAME = "qishui-ascript"
+PROJECT_NAME = "qishui-ascript"  # zip 文件名前缀
+FOLDER_NAME = "reward_script"  # zip 内工程文件夹名，不能带连字符，AScript 按 Python 包加载
 INCLUDE_SUFFIXES = (".py", ".md", ".txt", ".png", ".jpg", ".json", ".gitkeep")
 
 
@@ -43,7 +44,7 @@ def package(platform, version):
                     continue
                 full_path = os.path.join(dirpath, filename)
                 rel_path = os.path.relpath(full_path, source_dir)
-                archive.write(full_path, os.path.join(PROJECT_NAME, rel_path))
+                archive.write(full_path, os.path.join(FOLDER_NAME, rel_path))
                 count += 1
     print("%s（%d 个文件）" % (zip_path, count))
     return zip_path
