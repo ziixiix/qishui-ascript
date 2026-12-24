@@ -8,7 +8,8 @@
 Driver 接口。流程判定、点击白名单、停止条件都在共用核心里，
 与安卓版完全一致。改配置请改 config.py，不要改这里。
 
-运行方式：用 AScript 的 VS Code 插件把整个 ios 文件夹同步到 iPhone，
+运行方式：把整个 ios 文件夹改名为 reward_script，用 AScript 的 VS Code 插件同步到 iPhone，
+工程文件夹名不要带连字符，AScript 按 Python 包加载，带 - 的名字导入会失败。
 或在 AScript App 的工程管理里导入后点运行。iOS 没有安卓那样的
 /sdcard 目录，不要照安卓的放法操作。
 AScript 工程入口约定为 __init__.py 且主体直接写在顶层，不要加
