@@ -1,0 +1,24 @@
+name: Unit Tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Compile check
+        run: |
+          python -m py_compile android/__init__.py android/config.py android/reward_core.py
+          python -m py_compile ios/__init__.py ios/config.py ios/reward_core.py
+          python -m py_compile tools/package.py tests/test_core.py
+      - name: Unit tests
+        run: python -m unittest discover -s tests -v
