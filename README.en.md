@@ -1,10 +1,10 @@
 # Qishui Reward Assistant
 
-One repository, both platforms. An [ AScript ](https://www.ascript.cn) Python automation script for Qishui Music (汽水音乐): it taps the "免" (free) entry on the home screen, watches the rewarded ad in full, then taps "领取成功 → 领取奖励" to claim free listening time, looping until the daily quota runs out or your target count is reached.
+[简体中文](README.md) | English
 
-Author: [ TG @ziixiix ](https://t.me/ziixiix)
+Author: TG [@ziixiix](https://t.me/ziixiix)
 
-[ 中文 README ](README.md)
+One repository, both platforms. An [AScript](https://www.ascript.cn) Python automation script for Qishui Music (汽水音乐): it taps the "免" (free) entry on the home screen, watches the rewarded ad in full, then taps "领取成功 → 领取奖励" to claim free listening time, looping until the daily quota runs out or your target count is reached.
 
 ## Design
 
